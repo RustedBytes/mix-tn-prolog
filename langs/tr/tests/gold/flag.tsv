@@ -1,0 +1,5 @@
+Sayfa 5. Sonra 1. Dünya Savaşı.	6:8:ordinal_or_sentence_end|15:17:ordinal_by_noun_list
+Maç 3-1 bitti, toplantı 13.00 civarı.	5:8:range_or_score|26:31:time_or_number
+05.06.2024 tarihinde XYZ ve IV. Murat.	0:10:date_order|21:24:unknown_acronym|28:30:roman_numeral
+2.5 kg ve $100, 0532 123 45 67 Google	0:3:decimal_point|10:14:currency_symbol|16:30:phone_number|31:37:foreign_word
+Saat 13.00'te ve 25.12.2024 tarihinde.	

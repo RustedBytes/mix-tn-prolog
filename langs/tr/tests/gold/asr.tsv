@@ -1,0 +1,84 @@
+saat üç buçukta buluşalım	saat 3:30'da buluşalım
+dokuzu çeyrek geçe geldi	9:15'te geldi
+dokuza beş var	8:55
+saat on biri yirmi geçiyor	saat 11:20
+iki buçuk milyon lira kazandı	2,5 milyon TL kazandı
+bir buçuk kilo elma al	1,5 kilo elma al
+numaram sıfır beş üç iki bir iki üç dört beş altı yedi	numaram 0532 123 45 67
+ııı yani şey beş kişi geldi	ııı yani şey 5 kişi geldi
+eee yüzde elli indirim var	eee %50 indirim var
+sabah yedide kalktım	sabah 7'de kalktım
+akşam sekizde görüşürüz	akşam 8'de görüşürüz
+5 kilometre koştum	5 km koştum
+iki bin yirmi dört yılında	2024 yılında
+otuz altı buçuk derece ateşi var	36,5° ateşi var
+yüz yirmi kilometre hızla gidiyordu	120 km hızla gidiyordu
+on beş dakika sonra	15 dakika sonra
+üç gün sonra döneceğim	3 gün sonra döneceğim
+bin beş yüz lira verdim	1500 TL verdim
+ikide bir arıyor	ikide bir arıyor
+ellisini verdim	50'sini verdim
+yirmi beş yaşındayım	25 yaşındayım
+saat on ikide	saat 12'de
+yarın saat sekizde toplantı var	yarın saat 8'de toplantı var
+toplantı saat on dört otuzda	toplantı saat 14:30'da
+akşam yedi buçukta buluşalım	akşam 7:30'da buluşalım
+dokuzu çeyrek geçe evden çıktım	9:15'te evden çıktım
+saat dokuza on var	saat 8:50
+dokuza çeyrek kala geldi	8:45'te geldi
+bir buçuk saat bekledim	1,5 saat bekledim
+yarım saat sonra gel	yarım saat sonra gel
+yüzde yirmi beş indirim	%25 indirim
+üç yüz elli lira verdim	350 TL verdim
+iki bin yirmi beşte mezun oldum	2025'te mezun oldum
+yirmi üç nisanda tatil	23 Nisan'da tatil
+otuz bir aralık iki bin yirmi dört	31 Aralık 2024
+hava eksi on derece	hava -10°
+beş kilo domates aldım	5 kilo domates aldım
+üç kişiyiz	3 kişiyiz
+ikinci kattayım	ikinci kattayım
+yirminci yüzyıl	20. yüzyıl
+yüz yüze görüştük	yüz yüze görüştük
+bin lira borç aldım	1000 TL borç aldım
+bir milyon kişi izledi	1 milyon kişi izledi
+saat bir	saat 1
+sabah altıda kalktım	sabah 6'da kalktım
+ııı şey yani on dakika	ııı şey yani 10 dakika
+ben iki bin yılında doğdum	ben 2000 yılında doğdum
+bir iki gün içinde	1-2 gün içinde
+on üç otuzda başlıyor	13:30'da başlıyor
+beş yüz bin kişi	500.000 kişi
+sürüm iki nokta sıfır	sürüm 2.0
+kırk beş dakika sürdü	45 dakika sürdü
+ellinci yıl dönümü	50. yıl dönümü
+dört yüz kilometre yol yaptık	400 km yol yaptık
+eee onu bilmiyorum	eee onu bilmiyorum
+yedi sekiz kişi vardı	7-8 kişi vardı
+on iki bin beş yüz lira maaş	12.500 TL maaş
+sıfır beş yüz otuz iki yüz yirmi üç kırk beş altmış yedi numarayı ara	0532 123 45 67 numarayı ara
+artı doksan beş yüz otuz iki yüz yirmi üç kırk beş altmış yedi	+90 532 123 45 67
+yüzde yüz eminim	%100 eminim
+yüzde elli bir	%51
+binde beş	‰5
+dörtte üçü	3/4'ü
+saatte yüz kilometre	100 km/sa
+otuz yedi buçuk derece	37,5°
+ııı yani şey beş kişi geldi	yani şey 5 kişi geldi	drop
+eee yüzde elli indirim var	%50 indirim var	drop
+hmm saat ıı dokuzda	saat 9'da	drop
+saat 3 buçukta gel	saat 3:30'da gel
+2 bin lira	2000 TL
+3 bin beş yüz lira	3500 TL
+2 bin yirmi dörtte	2024'te
+bes kisi geldi	5 kişi geldi
+saat dorde ceyrek var	saat 3:45
+ucuncu kat	3. kat
+uc bucukta gel	3:30'da gel
+yirmi dortte	24'te
+nasılsın	Nasılsın?	punct
+geliyor musun	Geliyor musun?	punct
+saat kaçta geleceksin	Saat kaçta geleceksin?	punct
+yarın saat dokuzda geliyorum	Yarın saat 9'da geliyorum.	punct
+kimse gelmedi	Kimse gelmedi.	punct
+kadıkoy ile besiktas arası uskudar	Kadıköy ile Beşiktaş arası Üsküdar	vocab:Kadıköy;Beşiktaş;Üsküdar
+eee iki buçukta mı	2:30'da mı?	drop,punct

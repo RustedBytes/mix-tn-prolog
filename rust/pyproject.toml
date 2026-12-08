@@ -1,0 +1,14 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "mix-tn-prolog"
+version = "0.1.2"
+description = "Code-switched text normalization (uk, ru, tr, en, pl) written in Prolog"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[tool.maturin]
+features = ["python"]
+module-name = "mix_tn_prolog"

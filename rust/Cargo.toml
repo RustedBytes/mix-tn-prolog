@@ -1,0 +1,31 @@
+[package]
+name = "mix-tn-prolog"
+version = "0.1.2"
+edition = "2021"
+description = "Code-switched text normalization (TN, ITN, ASR ITN) for Ukrainian, Russian, Turkish, English and Polish, written in Prolog"
+license = "MIT"
+build = "build.rs"
+
+[lib]
+name = "mix_tn_prolog"
+crate-type = ["rlib", "cdylib"]
+
+[features]
+# Python bindings (build with `maturin build --release`).
+python = ["dep:pyo3"]
+# One embedded SWI-Prolog with every language instead of one Scryer machine
+# per language (needs libswipl; set SWIPL_LIB_DIR if it is not on the default
+# library path).
+swi = []
+
+[dependencies]
+scryer-prolog = { version = "0.10.0", default-features = false }
+uk-tn-prolog = { path = "../langs/uk/rust" }
+ru-tn-prolog = { path = "../langs/ru/rust" }
+tr-tn-prolog = { path = "../langs/tr/rust" }
+en-tn-prolog = { path = "../langs/en/rust" }
+pl-tn-prolog = { path = "../langs/pl/rust" }
+pyo3 = { version = "0.25", features = ["extension-module", "abi3-py39"], optional = true }
+
+[profile.release]
+debug = false
